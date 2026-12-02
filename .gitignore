@@ -1,0 +1,18 @@
+# secrets / env
+.env
+.env.*
+.venv/
+venv/
+
+# Claude scratch files (never commit)
+NOTES.md
+HANDOFF.md
+.claude/
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# reference solution (never commit)
+solution/
